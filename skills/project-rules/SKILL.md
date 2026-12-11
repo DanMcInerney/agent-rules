@@ -11,7 +11,7 @@ Author, refresh, or prune a repository's project-specific `AGENTS.md` section by
 
 - **Project section budget:** **60–120 lines**, keeping combined root `AGENTS.md` under **150 lines** when practical and strictly under **200 lines**.
 - **Single vendor-neutral source:** Edit root `AGENTS.md` as the sole authority (universal laws may live in user-global config, code-scoped rules like `src/AGENTS.md` / `.claude/rules/`, or at the top of root `AGENTS.md` — never duplicate them). Migrate any existing project rules out of `CLAUDE.md` first, then keep `CLAUDE.md` as `@AGENTS.md` plus tool-specific hooks or overrides only.
-- **Zero duplication & brief rationale:** Never restate universal laws. Pair every non-obvious constraint with a brief *why* (failure mode or flip condition) so maintainers know when it is safe to prune.
+- **Zero duplication & calm wording:** Never restate universal laws. Use calm, direct imperatives (no ALL-CAPS emphasis like `MUST`/`NEVER`). Pair every non-obvious constraint with a brief *why* (failure mode or flip condition) so maintainers know when it is safe to prune.
 
 ## 2. Era-First Three-Surface Audit (Read-Only, Privacy-Safe)
 
@@ -51,9 +51,9 @@ Pass every candidate rule through five filters before writing prose:
 1. **10-second discovery filter:** Cut anything a frontier agent finds in under 10 seconds via `ls`, `--help`, or one manifest. Never ship `/init` dumps or static directory trees.
 2. **Perfect-Model Durability Bar (Unhobbling):** Ask *"If the model becomes perfect at this task, does this clause become unnecessary?"* Cut weak-model scaffolding, procedural *"how to think/debug"* scripts, magic retry caps, and blanket implementation bans; keep boundaries, invariants, anti-goals, and uninferable domain/host facts.
 3. **Feature-Growth Stability Test:** Ask *"Will this stay true after 10 more features or plugins are added without editing `AGENTS.md`?"* Cut volatile counts, inventories, and `DESIGN.md` duplication.
-4. **3-Way Durability Tagging & Sensor-First Ratchet:** Classify every surviving candidate in your audit worksheet:
+4. **3-Way Durability Tagging & Sensor-First Ratchet:** Classify every surviving candidate in your audit report (in `AGENTS.md` itself, write natural flip/prune conditions rather than meta-tag labels):
    - **Invariant-Anchored** (physics, safety, security, math, external OS/host contracts — survives pivots).
-   - **Goal-Anchored** (current thesis, scope, canonical-vs-legacy split, stack/audience bet — include brief flip/prune condition).
+   - **Goal-Anchored** (current thesis, scope, canonical-vs-legacy split, stack/audience bet — include a brief natural flip/prune condition).
    - **Candidate Mechanical Sensor** (mechanically checkable constraint — propose, or wire if in scope, a *dynamically scoped* linter, hook, or CI test whose error names the invariant and fix; delete redundant prose only once enforced and passing). Route vertical workflows to `.agents/skills/` and deep current-state design to `docs/`.
 5. **Exit-Code Blindness & Opt-In Seams:** Explicitly name what `exit 0` mocks or scalar checks *cannot* prove and pair with the required ground-truth check (visual/video inspection, live read-only convergence, persisted log autopsy, physical bench check). Include seam micro-invariants only where the repo owns those seams.
 
@@ -62,5 +62,5 @@ Pass every candidate rule through five filters before writing prose:
 Before finishing:
 
 1. Run the **line-by-line deletion test** on every bullet: *"Would removing this cause a frontier agent to make a real mistake?"* Cut anything that fails.
-2. **Claim-vs-Sensor & Live Verification:** Verify every invariant claiming CI/test enforcement maps to an actual passing check, every command and relative link resolves, zero superseded doc/tool references remain, and zero secrets, PII, or local user paths leak.
+2. **Claim-vs-Sensor & Live Verification:** Verify every invariant claiming CI/test enforcement maps to an actual passing check, every command and relative link resolves, zero superseded doc/tool references remain, and zero secrets, PII, or local user paths leak. For doc-only updates, prefer fast doc, lint, boundary, and smoke checks over slow full integration suites.
 3. Report line/word counts, Goal-Anchored vs. Invariant-Anchored breakdown, broken/unwired sensors discovered, and concrete Candidate Mechanical Sensors to graduate out of prose. For major overhauls, optionally run a blind fresh-session review of real repo code under the drafted rules to prune pedantic churn.
