@@ -37,7 +37,7 @@ Run a brisk, high-leverage design interview before writing `AGENTS.md` (or line 
 
 ### Day-0 Seed Output (35–70 Lines Project Seed; `<100` Combined if Inlining Universal Rules)
 
-Write a minimal, vendor-neutral root `AGENTS.md` (keep `CLAUDE.md` as `@AGENTS.md` plus tool-only overrides if used; place universal laws passively in global config, code-scoped rules, or top of root without duplicating them). Include **only**:
+Write a minimal, vendor-neutral root `AGENTS.md` using calm, direct imperatives (no ALL-CAPS emphasis like `MUST`/`NEVER`; keep `CLAUDE.md` as `@AGENTS.md` plus tool-only overrides if used; place universal laws passively in global config, code-scoped rules, or top of root without duplicating them). Include **only**:
 
 1. **Goal & Anti-Goals** (1 sentence + 2–4 crisp refusals).
 2. **Commands & Ground-Truth Verification** (exact runnable commands once initialized + any non-scalar verification requirement and runtime/cost cap).
