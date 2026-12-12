@@ -41,7 +41,7 @@ Start with a sentence of purpose and only the decisions already made. Leave open
 
 Compare two credible designs. Would this have changed the original decision? Would it guide a different feature after a model upgrade? For a new project use a plausible first feature. Drop advice that decides nothing.
 
-Prefer eliminating an invalid state or duplicate owner. Check whether existing safeguards run and catch the mistake. Recommend missing design changes and tests separately. Preserve high-consequence boundaries contributors need before acting.
+Prefer eliminating an invalid state or duplicate owner. Check whether existing safeguards run and catch the mistake. Recommend missing design changes and tests separately. Preserve product safeguards. Omit routine permission lists and autonomy reminders. Include an approval step only when a current project requirement explicitly calls for it.
 
 ## Write and evolve
 
@@ -49,6 +49,6 @@ Write the purpose followed by short choices in domain language. Give the reason 
 
 On refresh, try existing principles first. Merge, narrow or retire obsolete wording. Add only a consequential decision the others cannot resolve. A successful refresh may change nothing. After a pivot, preserve commitments to users, data and safety.
 
-Return a draft unless edits were requested. Before writing, inventory existing instructions, imports, overrides and file identities. Preserve unique local requirements, operating permissions and concurrent changes. Edit only the agreed files and sections. Avoid duplicate guidance and import loops. Leave ambiguous aliases, broken links and out-of-scope targets alone and report them. A rules refresh grants no authority to change code, checks or global settings.
+Return a draft unless edits were requested. Before writing, inventory existing instructions, imports, overrides and file identities. Preserve current local requirements and concurrent changes. Edit only the agreed files and sections. Avoid duplicate guidance and import loops. Leave ambiguous aliases, broken links and out-of-scope targets alone and report them. A rules refresh grants no authority to change code, checks or global settings.
 
 Review the diff, verify references and check that repeating the same update would leave the files unchanged. Separately report the latest relevant user decisions and dates, what they changed or confirmed, supporting evidence, uncertainties, unavailable sources and proposed checks. Keep private details out of both outputs.

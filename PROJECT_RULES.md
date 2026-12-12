@@ -11,10 +11,10 @@ What would a capable contributor reasonably do differently without this sentence
 | People must be able to explain past alerts after thresholds change. | A project principle about historical evidence. |
 | Replaying an alert silently uses today's threshold. | A defect report and regression test. |
 | Two paths implement threshold selection differently. | A design change that gives the decision one owner. |
-| A production replay sends real messages. | An explicit operating boundary before anyone runs it. |
+| A production replay sends real messages. | Isolate replay from live delivery. |
 | The replay command has a new flag. | The command's help or the operating guide. |
 
-A file can hold both principles and necessary permissions. Keep them distinct. Approval requirements, spending limits and recovery obligations must survive an editorial cleanup. Preserve the reason behind a safety rule even if a check enforces part of it.
+Keep product safeguards distinct from instructions to the coding agent. A recording app may need consent before sharing audio. That says nothing about whether a contributor can push a commit. Omit generic permission lists and autonomy reminders. Retain only constraints grounded in current project requirements.
 
 ## Read conversations for purpose
 
@@ -58,6 +58,6 @@ A repository with no instruction file can still have years of product history. U
 - **Choose one owner.** Put the shared text in one effective location. Preserve a separate file's unique instructions and imports. A link in either direction can point at the same file. Never replace an alias with an import of itself. Return a draft for a dangling link, a target outside scope or an ambiguous owner.
 - **After a pivot or split**, trace obligations to the users, data and component that still own them. Remove displaced guidance in the agreed section. Report conflicting code, checks, global settings and unrelated instructions separately.
 - **Keep the smallest effective change.** Test the existing wording against the new decision before adding a rule. Leave a sound file alone. Match review effort to the consequences of getting the decision wrong.
-- **Verify the result.** Check the diff, references, permissions and a second application with unchanged evidence. Confirm that any claimed test runs in the relevant path and detects the failure. Leave live, destructive or billed checks unrun unless authorized. Report what you inspected, ran and could not verify.
+- **Verify the result.** Check the diff, references, safeguards and a second application with unchanged evidence. Confirm that any claimed test runs in the relevant path and detects the failure. Keep checks within the task's scope. Report what you inspected, ran and could not verify.
 
 The evidence belongs in the review. A useful summary names a recent owner decision and date, the earlier assumption it changed or confirmed, a relevant PR or defect, a valid exception and any remaining uncertainty. Omit fields that add no useful information.

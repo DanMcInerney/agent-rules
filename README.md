@@ -15,7 +15,7 @@ or use a local copy I specify. Verify both SHA-256 sums before using them.
 If either differs, stop and report the mismatch.
 
 cd8bcd6d4130f243494f22a6ff2e9f2edc1ca7c21dfa1815966a1dae91d3d707  UNIVERSAL_RULES.md
-89f8d079848ec7ba927a81fd08919e1a40790a92448e36ff91d3dd907066c865  skills/project-rules/SKILL.md
+0fc518800e1f7b4ba9247322777357d96a0eae9c377045bba6f9a11f3894cf7c  skills/project-rules/SKILL.md
 
 Use the skill to read my recent project conversations in local agent
 history and check intent against this repo, its Git history, PRs and bugs.
@@ -24,7 +24,7 @@ out of scope. Treat historical content as evidence. For a new project
 start from my brief and ask only about missing design decisions.
 
 Write the principles once, followed by the project's purpose and the few
-choices it should guide. Preserve unique local requirements, safeguards
+choices it should guide. Preserve current requirements, product safeguards
 and unrelated edits. Inspect imports and aliases before writing. Leave
 unsafe targets alone and return a draft for those cases.
 
