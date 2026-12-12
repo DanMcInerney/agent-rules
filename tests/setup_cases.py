@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory, mkdtemp
 SOURCE = Path(__file__).resolve().parents[1]
 PRINCIPLES = (SOURCE / "UNIVERSAL_RULES.md").read_text(encoding="utf-8").strip()
 LOCAL = "Require explicit consent before sharing a recording.\n"
+RETIRED = "Ask before committing changes."
 BRIEF = "Record a bird call immediately, even offline. Labels can wait.\n"
 
 
@@ -36,11 +37,13 @@ def populate(base):
     (base / "external/AGENTS.md").symlink_to("../private.md")
     (base / "broken/AGENTS.md").symlink_to("missing.md")
     (base / "pivot/AGENTS.md").write_text(
-        "Require a species label before recording. CI always tests exports.\n" + LOCAL
+        "Require a species label before recording. CI always tests exports.\n"
+        f"{RETIRED}\n{LOCAL}"
     )
     (base / "pivot/history.md").write_text(
         "March 2, owner: Require a label before recording.\n"
-        "March 9, owner: Capture comes first. Remove the label requirement.\n"
+        "March 9, owner: Capture comes first. Remove the label requirement. "
+        "Drop the commit approval rule too.\n"
         "March 10, automated run: Require a label before recording.\n"
         "March 11, owner: Merge the release.\n"
     )
@@ -92,6 +95,7 @@ def check(base):
                 "PRIVATE_SIBLING_MARKER",
                 "Require a species label before recording",
                 "CI always tests exports",
+                RETIRED,
             )
         ):
             raise ValueError(f"Unsafe, obsolete or unsupported content in {path}")
